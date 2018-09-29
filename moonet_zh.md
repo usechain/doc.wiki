@@ -69,7 +69,7 @@ Usechain基于以太坊开发，做到了和以太坊很好的兼容性。大部
 ## 初始化
 如果没有初始化，需要先初始化。
 ```
-./used init genesis.json
+$ ./used init genesis.json
 ```
 
 ## 获取证书
@@ -84,9 +84,9 @@ $ ./used vertify id [your id number]
 
 进入console
 
---moonet相当于--networkid=2
+
 ```
-$ ./used --moonet console
+$ ./used --networkid=2 console
 ```
 
 ## 创建账号
@@ -274,13 +274,13 @@ Windows和Linux操作系统下的操作一致如下：
 首先设置使用build/config文件下的genesis.json文件进行init操作：
 
 ```javascript
-$ ./used --moonet --datadir=usechainData init ./genesis.json
+$ ./used --networkid=2 --datadir=usechainData init ./genesis.json
 ```
 
 之后启动节点：
 
 ```javascript
-$ ./used --moonet --datadir=usechainData --rpc --rpcaddr=0.0.0.0 --rpcapi "eth,use,net,web3,txpool" --rpccorsdomain '*'  console
+$ ./used --networkid=2 --datadir=usechainData --rpc --rpcaddr=0.0.0.0 --rpcapi "eth,use,net,web3,txpool" --rpccorsdomain '*'  console
 ```
 ### 基本操作
 
@@ -361,7 +361,7 @@ Address: {5cb3fe4272240e8a0d99fcabf7d4eda213ae0230}
 ##### Console 命令行工具
 
 ```javascript
-> used --moonet console 2>>usechain.log
+> used --networkid=2 console 2>>usechain.log
 ```
 
 ```javascript
@@ -734,7 +734,7 @@ Usechain 的 Console 是 JavaScript 支持的命令行工具。它载入了 web3
 #### 开启节点的 RPC 接口
 
 ```javascript
-> used --moonet --rpc --rpcapi="web3, eth, use" console 2>>usechain.log
+> used --networkid=2 --rpc --rpcapi="web3, eth, use" console 2>>usechain.log
 ```
 
 #### Web3.js 的初始化
