@@ -3,10 +3,10 @@
 演示命令都是在ubuntu 18.04上测试通过。
 
 ## 下载
-- mac
-- redhat linux
-- ubuntu linux
-- windows 安装程序
+- [mac](https://github.com/usechain/go-usechain/releases/download/v0.1.0/used-darwin-amd64-0.1.0.tar.gz)
+- [redhat/centos linux](https://github.com/usechain/go-usechain/releases/download/v0.1.0/usechain-centos-X86_64-0.1.0.tar.gz)
+- [ubuntu linux](https://github.com/usechain/go-usechain/releases/download/v0.1.0/usechain-ubuntu-X86_64-0.1.0.tar.gz)
+- [windows 安装程序](https://github.com/usechain/go-usechain/releases/download/v0.1.0/usechain-win64-0.1.0.exe)
 
 ## 初始化
 如果没有初始化，需要先初始化。
