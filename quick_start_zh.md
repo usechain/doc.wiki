@@ -11,7 +11,7 @@
 ## 初始化
 如果没有初始化，需要先初始化。
 ```
-./used init genesis.json
+$ ./used init genesis.json
 ```
 
 ## 获取证书
