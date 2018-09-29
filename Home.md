@@ -2,7 +2,8 @@ Welcome to the Usechain doc wiki!
 
 Moonet is the Usechain testnet. 
 # Moonet document 
-- [Quick start](quick_start_en)
+- [Quick start[English]](quick_start_en)
+- [Quick start[中文]](quick_start_zh)
 - [Document [English]](moonet_en)
-- [Document [Simple Chinese]](moonet_zh)
+- [Document [中文]](moonet_zh)
 
