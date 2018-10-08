@@ -558,7 +558,7 @@ Usechain 账号包括一次性地址、主地址和子地址。
 > use.sendOneTimeTransaction({from:eth.accounts[0],to:sc,gas:'0x332423'})
 ```
 
-** 主账户验证 **
+####  主账户验证 
 
 在用户产生一次性账户后，可以进行主账户的验证。
 
@@ -583,7 +583,7 @@ Usechain 账号包括一次性地址、主地址和子地址。
 > use.sendMainTransaction(eth.accounts[0],{from:eth.accounts[1],to:sc,gas:'0x332423'})
 ```
 
-**子账户验证**
+#### 子账户验证
 
 子账户的验证流程与主账户比较类似，区别在于子账户的父地址可以是主账户地址或者子账户，同时子账户的公钥镜像可以使用多次。 
 
