@@ -16,7 +16,7 @@ Usechain基于以太坊开发，做到了和以太坊很好的兼容性。大部
 - 关心Usechain进展的用户，但可能存在读不明白的地方，跳过即可。
 
 ## 相关资源
-- [Usechain 技术白皮书](https://usechain.net/usechain_cn.pdf)
+- [Usechain 技术白皮书](https://usechain.net/usechain_tech_cn.pdf)
 - [本文官方地址](https://github.com/usechain/doc/wiki)
 - [以太坊wiki](https://github.com/ethereum/wiki/wiki)
 
