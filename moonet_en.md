@@ -15,7 +15,7 @@ The official document link is [https://github.com/usechain/doc/wiki](https://git
 - Users who concern for the Usechain project progress. if readers find some parts hard to understand, we sugguest to skip. 
 
 ## Resources
-- [Usechain Technical Whitepaper](https://usechain.net/usechain_cn.pdf)
+- [Usechain Technical Whitepaper](https://usechain.net/usechain_tech_en.pdf)
 - [Official document link](https://github.com/usechain/doc/wiki)
 - [Ethereum wiki](https://github.com/ethereum/wiki/wiki)
 
