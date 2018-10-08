@@ -55,10 +55,11 @@ We welcome you to provide reports on compatibility issues and operation testing 
  This tutorial, if not specified，execute commands in console after executing ./used. The demo commands are all tested on ubuntu 18.04. 
 
 ## Download
-- mac
-- redhat linux
-- ubuntu linux
-- windows Installer
+- [mac](https://github.com/usechain/go-usechain/releases/download/v0.1.0/used-darwin-amd64-0.1.0.tar.gz)
+- [redhat/centos linux](https://github.com/usechain/go-usechain/releases/download/v0.1.0/usechain-centos-X86_64-0.1.0.tar.gz)
+- [ubuntu linux](https://github.com/usechain/go-usechain/releases/download/v0.1.0/usechain-ubuntu-X86_64-0.1.0.tar.gz)
+- [windows](https://github.com/usechain/go-usechain/releases/download/v0.1.0/usechain-win64-0.1.0.zip)
+
 
 ## Initialize To get started, you need to do the initialization first. 
 ```
