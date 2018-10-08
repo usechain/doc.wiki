@@ -129,7 +129,7 @@ true
 ```
 
 ## 领取测试币
-访问 [https://moonet.usechain.net/gettoken](https://moonet.usechain.net/gettoken) ，输入需要获取代币的地址，获取测试币，用于向Usechain公链测试网注册。每次可以获取10个USE。
+访问 [http://moonet.usechain.net/gettoken](http://moonet.usechain.net/gettoken) ，输入需要获取代币的地址，获取测试币，用于向Usechain公链测试网注册。每次可以获取10个USE。
 
 ## Usechain账号注册
 用户需要先认证注册，才能成为不受限用户。
@@ -198,7 +198,7 @@ true
 ```
 
 ## 查询交易
-1. 可以在[区块链浏览器](https://moonet.usechain.net)中查询transaction或者address
+1. 可以在[区块链浏览器](http://moonet.usechain.net)中查询transaction或者address
 2. 可以在console中查询transaction或者address
 
 ```
@@ -231,7 +231,7 @@ GitHub: [https://github.com/usechain/go-usechain](https://github.com/usechain/go
 
 Discord: [https://discord.gg/33ZTkV3](https://discord.gg/33ZTkV3)
 
-测试网: https://moonet.usechain.net
+测试网: http://moonet.usechain.net
 
 ### 编译过程
 
