@@ -69,7 +69,7 @@ We welcome you to provide reports on compatibility issues and operation testing 
 ## Get Certificate In this step, you will get your CA credential automatically, the testnet won't do the manual review. To get your credential, run the following command on Command Prompt：
 
 ```
-$ ./used vertify id [your id number]
+$ ./used verify id [your id number]
 ```
 
 ## Open console
