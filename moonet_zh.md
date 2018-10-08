@@ -129,7 +129,7 @@ true
 ```
 
 ## 领取测试币
-访问 [http://moonet.usechain.net/gettoken](http://moonet.usechain.net/gettoken) ，输入需要获取代币的地址，获取测试币，用于向Usechain公链测试网注册。每次可以获取10个USE。
+访问 [http://moonet.usechain.net/#/gettoken](http://moonet.usechain.net/#/gettoken) ，输入需要获取代币的地址，获取测试币，用于向Usechain公链测试网注册。每次可以获取10个USE。
 
 ## Usechain账号注册
 用户需要先认证注册，才能成为不受限用户。
@@ -324,7 +324,7 @@ $ ./used --networkid=2 --datadir=usechainData --rpc --rpcaddr=0.0.0.0 --rpcapi "
 
 ### static-nodes.json
 
-`["enode://21973f2d49bb244f089dfd8fb362623c06ddb1c095e21fddaaf3abb83b9541c1a8d3bdca575272d237742cc35aa4ba36f3aabd968148833f159765c119021eb0@39.105.102.190:30303",
+`["enode://3b56784fb7c72963a78301de99cc51f79439f4acdb0473ef71d05d1f6ed4dc5eaa9d3413dcb2befc869ce5c9ec1c97125fe664eb45563607a41ee52437cfe497@39.105.102.190:30303",
 "enode://d53bb4ef27ca41ef397464ad41930d69f029001e9a75ef1d93a1694788f32093748a67c0b0b8d955827bc10dd55567c94b09be238578f8d2d90065f866467647@39.105.89.191:30303",
 "enode://6289703f7cd8f370c1e7a822c164d733de27e549e0c3dc18cb21db174dec475ac65f10dba1a68809d7f9c5b19fb50366538ec5b2e541dc619c0e6acac1c25daf@39.107.67.179:30303"]`
 
