@@ -77,7 +77,7 @@ $ ./used init genesis.json
 在操作系统命令行中执行如下命令：
 
 ```
-$ ./used verrify id [your id number]
+$ ./used verify id [your id number]
 ```
 
 ## 进入console
