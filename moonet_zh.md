@@ -66,12 +66,6 @@ Usechain基于以太坊开发，做到了和以太坊很好的兼容性。大部
 - [ubuntu linux](https://github.com/usechain/go-usechain/releases/download/v0.1.0/usechain-ubuntu-X86_64-0.1.0.tar.gz)
 - [windows 安装程序](https://github.com/usechain/go-usechain/releases/download/v0.1.0/usechain-win64-0.1.0.zip)
 
-## 初始化
-如果没有初始化，需要先初始化。
-```
-$ ./used init genesis.json
-```
-
 ## 获取证书
 这一步会拿到CA证书。测试网不做人工审核，自动获取证书。
 在操作系统命令行中执行如下命令：
