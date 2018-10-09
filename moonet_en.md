@@ -269,13 +269,13 @@ $ ./used --moonet --datadir=usechainData --rpc --rpcaddr=0.0.0.0 --rpcapi "eth,u
 2. Start mining You need to unlock the account first
 
 ```javascript
-> personal.unlockAccount(use.accounts[0],"passwd")
+> personal.unlockAccount(eth.accounts[0],"passwd")
 ```
 
 3. Register to be a miner
 
 ```javascript
-> use.minerRegister({from: use.accounts[0]})
+> use.minerRegister({from: eth.accounts[0]})
 ```
 
 4. Start mining
