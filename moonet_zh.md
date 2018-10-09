@@ -295,13 +295,13 @@ $ ./used --networkid=2 --datadir=usechainData --rpc --rpcaddr=0.0.0.0 --rpcapi "
 首先需要对账户进行解锁操作
 
 ```javascript
-> personal.unlockAccount(use.accounts[0],"passwd")
+> personal.unlockAccount(eth.accounts[0],"passwd")
 ```
 
 3. 注册矿工
 
 ```javascript
-> use.minerRegister({from: use.accounts[0]})
+> use.minerRegister({from: eth.accounts[0]})
 ```
 
 4. 启动挖矿
