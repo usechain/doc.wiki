@@ -61,11 +61,6 @@ We welcome you to provide reports on compatibility issues and operation testing 
 - [windows](https://github.com/usechain/go-usechain/releases/download/v0.1.0/usechain-win64-0.1.0.zip)
 
 
-## Initialize To get started, you need to do the initialization first. 
-```
-./used init genesis.json
-```
-
 ## Get Certificate In this step, you will get your CA credential automatically, the testnet won't do the manual review. To get your credential, run the following command on Command Prompt：
 
 ```
@@ -76,7 +71,7 @@ $ ./used verify id [your id number]
 
  Open console
 
---moonet equals to--networkid=2
+--moonet equals to --networkid=2
 ```
 $ ./used --moonet console
 ```
