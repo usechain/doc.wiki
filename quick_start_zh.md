@@ -18,8 +18,10 @@ $ ./used init genesis.json
 这一步会拿到CA证书。测试网不做人工审核，自动获取证书。
 在操作系统命令行中执行如下命令：
 
-```
-$ ./used vertify id [your id number]
+```bash
+$ ./used verify --id=[your id number] --photo=[your photo path]
+# Then you will see idKey in your terminal.
+$ ./used verify -query=[idKey]
 ```
 
 ## 进入console
