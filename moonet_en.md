@@ -63,8 +63,10 @@ We welcome you to provide reports on compatibility issues and operation testing 
 
 ## Get Certificate In this step, you will get your CA credential automatically, the testnet won't do the manual review. To get your credential, run the following command on Command Prompt：
 
-```
-$ ./used verify id [your id number]
+```bash
+$ ./used verify --id=[your id number] --photo=[your photo path]
+# Then you will see idKey in your terminal.
+$ ./used verify -query=[idKey]
 ```
 
 ## Open console
