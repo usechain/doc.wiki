@@ -66,7 +66,7 @@ We welcome you to provide reports on compatibility issues and operation testing 
 ```bash
 $ ./used verify --id=[your id number] --photo=[your photo path]
 # Then you will see idKey in your terminal.
-$ ./used verify -query=[idKey]
+$ ./used verify --query=[idKey]
 ```
 
 ## Open console
