@@ -21,7 +21,7 @@ $ ./used init genesis.json
 ```bash
 $ ./used verify --id=[your id number] --photo=[your photo path]
 # Then you will see idKey in your terminal.
-$ ./used verify -query=[idKey]
+$ ./used verify --query=[idKey]
 ```
 
 ## 进入console
