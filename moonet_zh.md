@@ -199,6 +199,7 @@ true
 
 ```
 > eth.getBalance(address)
+> eth.getTransaction(txHash)
 ```
 ---
 # Usechain 客户端
