@@ -156,7 +156,7 @@ true
 3. 子账号注册
 
 ```
-> use.sendSubTransaction(eth.accounts[1],{from:eth.accounts[2],to:sc, gas:'0x332423'}
+> use.sendSubTransaction(eth.accounts[1],{from:eth.accounts[2],to:sc, gas:'0x332423'})
 ```
 
 ## 交易
