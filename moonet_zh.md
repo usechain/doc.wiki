@@ -234,7 +234,7 @@ Discord: [https://discord.gg/33ZTkV3](https://discord.gg/33ZTkV3)
 
 ##### Windows
 
-需要先在本地配置好Go语言和git环境，建议Go语言版本为1.10，git使用最新版本
+需要先在本地配置好Go语言和git环境，建议Go语言版本为1.10，git使用最新版本（如果出现编译失败的问题，可能是go版本过高，可将go语言版本调整至1.9或1.10）
 
 之后从官方github下载usechain源码:
 
