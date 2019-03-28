@@ -28,4 +28,5 @@ Moonet is the Usechain testnet.
 - [Moonet Document [English]](moonet_en)
 - [Moonet Document [中文]](moonet_zh)
 - [Moonet Explorer](http://moonet.usechain.cn/#/explorer)
+
 Sidebar lists all pages.
