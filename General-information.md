@@ -20,7 +20,7 @@ Usechain公链为用户提供最终救济渠道。
 ## 身份信用等级
 用户有独立标志，表示通过基础身份认证。
 
-用户信用有相应[星钻体系](https://github.com/usechain/doc/wiki/usechain_notes)，方便交易方直观了解其信用等级。
+用户信用有相应[星钻体系](usechain_notes)，方便交易方直观了解其信用等级。
 
 用户的积分可以分为4类：交易分，认证分，评价分和奖惩分。
 
@@ -621,7 +621,7 @@ u= Hash(aC) + r
 
 # 认证注册流程
 
-完整流程参考：[KYC 流程](https://github.com/usechain/go-usechain/wiki/usechain_notes#kyc)
+完整流程参考：[KYC 流程](usechain_notes#kyc)
 ```
 sequenceDiagram
 User->>CA: 1 身份信息
