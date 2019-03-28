@@ -103,7 +103,23 @@ $ ./build/bin/used verify
 
 按照提示顺序输入身份信息，目前证件类型仅支持身份证
 
-信息填写可参考身份[字段设置](https://note.youdao.com/ynoteshare1/index.html?id=49f9b99b3092f083542b6664944f71b6&type=note#/)
+信息填写可参考身份[字段设置](General-information)
+
+会生成内容大致如下的json。
+```json
+{
+    "hash256(certtype-id)": {
+        "id": "123456(身份证号码)",
+        "certype": "1(身份证)",
+        "name": "张三",
+        "sex":"1",
+        "ename":"zhang san(opt)",
+        "nation": "cn",
+        "addr": "beijing...",
+        "birthday": "2008-11-01"
+    }
+}
+```
 
 #### 2.提交认证信息到 CA 服务器
 
