@@ -1,6 +1,7 @@
 # UseChain Mainnet 用户操作手册
 
 ### 源码安装
+！需要注意，go-usechain 源码下载完成后，需放到GOPATH/src/usechain下面。可以直接在该目录下执行git clone。
 
 1）Install git
 
