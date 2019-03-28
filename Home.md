@@ -8,7 +8,7 @@ Usechain is developed based on Ethereum and is well compatible with Ethereum. Mo
 
 In the future, we will make better optimization in terms of identity, to achieve higher transaction performance and provide basic financial functions to support large-scale ecological applications.
 
-Mainnet document entries:
+# Mainnet document entries:
 - [General information](General-information)
 - [Usechain key notes](usechain_notes) 
 - [User Manual (Mainnet)](用户操作手册(Mainnet))
@@ -21,7 +21,7 @@ Mainnet document entries:
 # Moonet documents
 
 Moonet is the Usechain testnet. 
-# Moonet document 
+
 - [User manual (Moonet)](用户操作手册(Moonet))
 - [Quick start[English]](moonet_en#quick-start)
 - [Quick start[中文]](moonet_zh#快速入门)
