@@ -5,6 +5,13 @@
 当链上地址拥有真实身份后，也就意味着链上地址是稀有的。通过矿工签名构造前向相关的VRF（可验证随机函数），结合BFT移动检查点机制，保证了主链的高效性，同时赋予了交易的最终确认性，平均25s内即可完成交易的最终确认。类似于常见的POS算法，RPOW算法移除了算力竞争，避免资源浪费，降低了对节点性能的要求。由于一个真实身份只会对应一个挖矿地址，在保证交易性能的前提下，真正做到了“1 person 1 vote”的去中心化区块链系统。
 
 ## RPOW 挖矿
+需要注意注册成为矿工必须是主地址且认证审核通过
+
+### 查看主地址是否验证通过
+
+```
+> use.getCertifications(use.coinbase)
+```
 
 ### 账户解锁
 
@@ -27,8 +34,8 @@ true
 
 
 #### 矿工注册
-
-在Mainnet中，想要成为矿工必须要向链上合约发送矿工注册申请；注册成功后，才能进行矿工出块
+矿工注册交易，必须缴纳50USE作为矿工押金。
+在Mainnet中，想要成为矿工必须要向链上合约发送矿工注册申请；注册成功后，才能进行矿工出块。
 
 |  Client  | Method                                                       |
 | :------: | :----------------------------------------------------------- |
@@ -37,8 +44,14 @@ true
 
 ##### Example
 
-```javascript
-> use.minerRegister({from: address})
+```
+> use.minerRegister({from:use.accounts[0]})
+```
+
+或者
+
+```
+> use.sendTransaction({from:use.accounts[0],to:"0xfffffffffffffffffffffffffffffffff0000002",value:web3.toHui(50, "use"),data:"0x819f163a", gas:2000000, gasPrice:20000000000})
 ```
 
 #### 查询矿工
@@ -54,7 +67,7 @@ true
 ```javascript
 > use.isMiner(address)
 ```
-
+若返回值为1，则矿工注册通过；返回值为0，代表注册尚未完成或者注册失败
 
 
 #### 开启挖矿
