@@ -216,7 +216,8 @@ Usechain支持用户把身份和认证签名信息保存在本地，线上只保
             "[idhash]": {
                 "data": "[djajslaldkdk(用户公钥加密身份)]",
                 "nation":"cn",
-                "entity":[0/1/2/3],         "fpr":"[fpr123]",
+                "entity":[0/1/2/3], 
+                "fpr":"[fpr123]",
                 "alg": "RSA",
                 "certype": "[1身份证]",
                 "ver": 1,
