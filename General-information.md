@@ -20,7 +20,7 @@ Usechain公链为用户提供最终救济渠道。
 ## 身份信用等级
 用户有独立标志，表示通过基础身份认证。
 
-用户信用有相应[星钻体系](https://github.com/usechain/go-usechain/wiki/usechain_notes)，方便交易方直观了解其信用等级。
+用户信用有相应[星钻体系](https://github.com/usechain/doc/wiki/usechain_notes)，方便交易方直观了解其信用等级。
 
 用户的积分可以分为4类：交易分，认证分，评价分和奖惩分。
 
@@ -32,7 +32,7 @@ Usechain公链为用户提供最终救济渠道。
 
 ## 身份关系
 
-![](https://raw.githubusercontent.com/wiki/usechain/go-usechain/pic4.jpg)
+![](https://raw.githubusercontent.com/wiki/usechain/doc/pic4.jpg)
 
 ```
 graph TD
@@ -78,7 +78,7 @@ CA认证机构为了权威性，一般是社会公认的认证机构或者Usecha
 
 委员会成员必须具有身份3星以上。并且具有一定额度USE的锁仓。根据锁仓额排序。
 
-![](https://raw.githubusercontent.com/wiki/usechain/go-usechain/pic5.jpg)
+![](https://raw.githubusercontent.com/wiki/usechain/doc/pic5.jpg)
 
 ```
 graph TD
