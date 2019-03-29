@@ -5,11 +5,11 @@
 
 Usechain系统中矿工挖矿地址必须是主地址(一个真实身份只会拥有一个主地址)，且必须经过缴纳押金，在矿工列表合约中进行注册才可以进行出块。
 
-![](https://raw.githubusercontent.com/wiki/usechain/go-usechain/pic6.jpg)
+![](https://raw.githubusercontent.com/wiki/usechain/doc/pic6.jpg)
 
 进行矿工注册时，用户需要缴纳一定数量的USE代币作为抵押金，暂定为50USE，具体金额会根据整个网络中矿工人数和区块收益进行及时的调整，且挖矿有一定时间周期，时间周期为5256000块(大约360天)，到期后矿工需要重新注册，且之前缴纳的押金不返还，作为下一轮挖矿周期的奖励。在每一轮的挖矿周期内，矿工可以中途选择退出，返还部分押金，返还押金计算公式为：
 
-![](https://raw.githubusercontent.com/wiki/usechain/go-usechain/pic9.jpg)
+![](https://raw.githubusercontent.com/wiki/usechain/doc/pic9.jpg)
 
 其中，为从注册成功至退出经历的区块数量，为初始押金，为应返还的押金金额，σ为固定金额，暂定为。σ的存在是为了保证矿工不至于频繁的进行注册和注销操作。
 
@@ -27,7 +27,7 @@ Usechain系统中矿工挖矿地址必须是主地址(一个真实身份只会�
 
 而在矿工列表处理上，需要注意在进行目标矿工ID计算时，公式
 
-![](https://raw.githubusercontent.com/wiki/usechain/go-usechain/pic7.jpg)
+![](https://raw.githubusercontent.com/wiki/usechain/doc/pic7.jpg)
 
 其中的N代表的是r-1区块高度上的矿工总数的状态。
 
@@ -54,7 +54,7 @@ Usechain系统中矿工挖矿地址必须是主地址(一个真实身份只会�
 #### 矿工列表调整空间及如何避免
 在前文提到，矿工挖矿通过公式
 
-![](https://raw.githubusercontent.com/wiki/usechain/go-usechain/pic8.jpg)
+![](https://raw.githubusercontent.com/wiki/usechain/doc/pic8.jpg)
 
 计算而来，可以看到在前一个区块已确定的情况下，下一个区块的出块权就是确定的。但是，有没有可能前一个矿工通过调整部分参数，使得自己或者合作矿工获得下一个区块的出块权？为了简单解释，假定往前第二个矿工没有进行作恶。
 实际上，前一个矿工参数调整空间十分有限， coinbase，r-1，Sig 均无法调整，coinbase为矿工地址，r-1为区块高度，Sig-r-1是对确定值的签名，所以是没有任何调整空间的。
