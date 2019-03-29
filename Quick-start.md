@@ -1,0 +1,370 @@
+# Quick start
+
+This is a quick start manual for build, create account, send tranctions, do kyc ,regist miner and mine.
+
+# Abstract
+We welcome developers and users who are interested in Usechain to build the technology community together. We will reward outstanding developers, or offer work opportunities to build a truly decentralized world together. 
+
+- Source Code [go-usechain](https://github.com/usechain/go-usechain)
+- Forum [discord](https://discord.gg/33ZTkV3)
+- Please submit bugs and your requirement directly on github's issues. 
+
+## Pre-Condition
+### Hardware
+- CPU 1GHz single core or above- Free Memory 4 GB or above, 8GB is recommended- Broadband 1MBps or above - Hard Disk 10GB free hard disk or above
+
+### Supported Operating Systems 
+We welcome you to provide reports on compatibility issues and operation testing document. 
+- Mac OSX 10 or above
+- Redhat/Centos 6 or above
+- Ubuntu 14.4 or above
+- Windows 7 or above
+- Other Linux distributions
+
+### Software The build enviroment may rely on the following  languages
+
+- go 1.9 or above
+- node.js 8.11 or above
+- npm 5 or above
+- python 3.5 or above
+- bash
+- git
+
+# Build from source
+```sh
+zhouhh@/Users/zhouhh/go/src/github.com/usechain/ $ git clone https://github.com/usechain/go-usechain.git
+```
+
+or pull from develop branch
+
+```
+zhouhh@/Users/zhouhh/go/src/github.com/usechain/go-usechain git:(develop) $ git pull
+```
+run `make all` to build and prepare enviroment.
+
+```
+zhouhh@/Users/zhouhh/go/src/github.com/usechain/go-usechain git:(develop) $ make all
+build/env.sh go run build/ci.go install
+The minimum golang version required is: 1.10.1
+Your current golang version is : 1.12.
+Your golang version is OK!
+...
+Usechain ConfigDir: /Users/zhouhh/Library/usechain
+prepare configure files....
+ls /Users/zhouhh/Library/usechain:
+history		keystore	mainnetCA.pem	moonetCA.pem	used
+
+Done!
+
+```
+
+# Command help
+if you need help, you can run `used --help` .
+
+```
+zhouhh@/Users/zhouhh/go/src/github.com/usechain/go-usechain git:(develop) $ ./build/bin/used --help
+NAME:
+   used - the go-usechain command line interface
+
+   Copyright 2017-2018 The go-usechain Authors
+
+USAGE:
+   used [options] command [command options] [arguments...]
+
+VERSION:
+   0.0.1-use-c1c87989
+
+COMMANDS:
+   account     Manage accounts
+   attach      Start an interactive JavaScript environment (connect to node)
+   bug         opens a window to report a bug on the geth repo
+   console     Start an interactive JavaScript environment
+   copydb      Create a local chain from a target chaindata folder
+   dump        Dump a specific block from storage
+   dumpconfig  Show configuration values
+   export      Export blockchain into file
+   import      Import a blockchain file
+   init        Bootstrap and initialize a new genesis block
+   js          Execute the specified JavaScript files
+   monitor     Monitor and visualize node metrics
+   removedb    Remove blockchain and state databases
+   verify      Verify address
+   wallet      Manage Usechain presale wallets
+   help, h     Shows a list of commands or help for one command
+
+USECHAIN OPTIONS:
+  --config value                              TOML configuration file
+  --datadir "/Users/zhouhh/Library/usechain"  Data directory for the databases and keystore
+  --keystore                                  Directory for the keystore (default = inside the datadir)
+  --nousb                                     Disables monitoring for and managing USB hardware wallets
+  --networkid value                           Network identifier (integer, 1=Frontier, 2=Moonet) (default: 1)
+  --testnet                                   test network: pre-configured random-proof-of-work test network
+  --moonet                                    moonet network: pre-configured random-proof-of-work test network
+  --syncmode "fast"                           Blockchain sync mode ("fast", "full", or "light")
+  --gcmode value                              Blockchain garbage collection mode ("full", "archive") (default: "full")
+  --ethstats value                            Reporting URL of a ethstats service (nodename:secret@host:port)
+  --identity value                            Custom node name
+  --id value                                  User identity id
+  --info value                                User identity info file
+  --moonetca                                  User register CA server
+  --photo value                               User identity photos
+  --query value                               query for CA
+  --lightserv value                           Maximum percentage of time allowed for serving LES requests (0-90) (default: 0)
+  --lightpeers value                          Maximum number of LES client peers (default: 100)
+  --lightkdf                                  Reduce key-derivation RAM & CPU usage at some expense of KDF strength
+
+DEVELOPER CHAIN OPTIONS:
+  --dev               Ephemeral proof-of-authority network with a pre-funded developer account, mining enabled
+  --dev.period value  Block period to use in developer mode (0 = mine only if transaction pending) (default: 0)
+
+RPOW OPTIONS:
+
+TRANSACTION POOL OPTIONS:
+  --txpool.nolocals            Disables price exemptions for locally submitted transactions
+  --txpool.journal value       Disk journal for local transaction to survive node restarts (default: "transactions.rlp")
+  --txpool.rejournal value     Time interval to regenerate the local transaction journal (default: 1h0m0s)
+  --txpool.pricelimit value    Minimum gas price limit to enforce for acceptance into the pool (default: 1000000)
+  --txpool.pricebump value     Price bump percentage to replace an already existing transaction (default: 10)
+  --txpool.accountslots value  Minimum number of executable transaction slots guaranteed per account (default: 16)
+  --txpool.globalslots value   Maximum number of executable transaction slots for all accounts (default: 8192)
+  --txpool.accountqueue value  Maximum number of non-executable transaction slots permitted per account (default: 2048)
+  --txpool.globalqueue value   Maximum number of non-executable transaction slots for all accounts (default: 16384)
+  --txpool.lifetime value      Maximum amount of time non-executable transaction are queued (default: 3h0m0s)
+
+PERFORMANCE TUNING OPTIONS:
+  --cache value            Megabytes of memory allocated to internal caching (default: 1024)
+  --cache.database value   Percentage of cache memory allowance to use for database io (default: 75)
+  --cache.gc value         Percentage of cache memory allowance to use for trie pruning (default: 25)
+  --trie-cache-gens value  Number of trie node generations to keep in memory (default: 120)
+
+ACCOUNT OPTIONS:
+  --unlock value    Comma separated list of accounts to unlock
+  --password value  Password file to use for non-interactive password input
+
+API AND CONSOLE OPTIONS:
+  --rpc                  Enable the HTTP-RPC server
+  --rpcaddr value        HTTP-RPC server listening interface (default: "localhost")
+  --rpcport value        HTTP-RPC server listening port (default: 8848)
+  --rpcapi value         API's offered over the HTTP-RPC interface
+  --ws                   Enable the WS-RPC server
+  --wsaddr value         WS-RPC server listening interface (default: "localhost")
+  --wsport value         WS-RPC server listening port (default: 8849)
+  --wsapi value          API's offered over the WS-RPC interface
+  --wsorigins value      Origins from which to accept websockets requests
+  --ipcdisable           Disable the IPC-RPC server
+  --ipcpath              Filename for IPC socket/pipe within the datadir (explicit paths escape it)
+  --rpccorsdomain value  Comma separated list of domains from which to accept cross origin requests (browser enforced)
+  --rpcvhosts value      Comma separated list of virtual hostnames from which to accept requests (server enforced). Accepts '*' wildcard. (default: "localhost")
+  --jspath loadScript    JavaScript root path for loadScript (default: ".")
+  --exec value           Execute JavaScript statement
+  --preload value        Comma separated list of JavaScript files to preload into the console
+
+NETWORKING OPTIONS:
+  --bootnodes value     Comma separated enode URLs for P2P discovery bootstrap (set v4+v5 instead for light servers)
+  --bootnodesv4 value   Comma separated enode URLs for P2P v4 discovery bootstrap (light server, full nodes)
+  --bootnodesv5 value   Comma separated enode URLs for P2P v5 discovery bootstrap (light server, light nodes)
+  --port value          Network listening port (default: 40404)
+  --maxpeers value      Maximum number of network peers (network disabled if set to 0) (default: 25)
+  --maxpendpeers value  Maximum number of pending connection attempts (defaults used if set to 0) (default: 0)
+  --nat value           NAT port mapping mechanism (any|none|upnp|pmp|extip:<IP>) (default: "any")
+  --nodiscover          Disables the peer discovery mechanism (manual peer addition)
+  --v5disc              Enables the experimental RLPx V5 (Topic Discovery) mechanism
+  --netrestrict value   Restricts network communication to the given IP networks (CIDR masks)
+  --nodekey value       P2P node key file
+  --nodekeyhex value    P2P node key as hex (for testing)
+
+MINER OPTIONS:
+  --committee              Enable committing
+  --mine                   Enable mining
+  --minerthreads value     Number of CPU threads to use for mining (default: 4)
+  --usebase value          Public address for block mining rewards (default = first account created) (default: "0")
+  --targetgaslimit value   Target gas limit sets the artificial target gas floor for the blocks to mine (default: 21000000)
+  --gasprice "1000000000"  Minimal gas price to accept for mining a transactions
+  --extradata value        Block extra data set by the miner (default = client version)
+
+GAS PRICE ORACLE OPTIONS:
+  --gpoblocks value      Number of recent blocks to check for gas prices (default: 20)
+  --gpopercentile value  Suggested gas price is the given percentile of a set of recent transaction gas prices (default: 60)
+
+VIRTUAL MACHINE OPTIONS:
+  --vmdebug  Record information useful for VM and contract debugging
+
+LOGGING AND DEBUGGING OPTIONS:
+  --metrics                 Enable metrics collection and reporting
+  --fakepow                 Disables random-proof-of-work verification
+  --nocompaction            Disables db compaction after import
+  --verbosity value         Logging verbosity: 0=silent, 1=error, 2=warn, 3=info, 4=debug, 5=detail (default: 3)
+  --vmodule value           Per-module verbosity: comma-separated list of <pattern>=<level> (e.g. eth/*=5,p2p=4)
+  --backtrace value         Request a stack trace at a specific logging statement (e.g. "block.go:271")
+  --debug                   Prepends log messages with call-site location (file and line number)
+  --pprof                   Enable the pprof HTTP server
+  --pprofaddr value         pprof HTTP server listening interface (default: "127.0.0.1")
+  --pprofport value         pprof HTTP server listening port (default: 6060)
+  --memprofilerate value    Turn on memory profiling with the given rate (default: 524288)
+  --blockprofilerate value  Turn on block profiling with the given rate (default: 0)
+  --cpuprofile value        Write CPU profile to the given file
+  --trace value             Write execution trace to the given file
+
+WHISPER (EXPERIMENTAL) OPTIONS:
+  --shh                       Enable Whisper
+  --shh.maxmessagesize value  Max message size accepted (default: 1048576)
+  --shh.pow value             Minimum POW accepted (default: 0.2)
+
+DEPRECATED OPTIONS:
+  --fast   Enable fast syncing through state downloads
+  --light  Enable light client mode
+
+MISC OPTIONS:
+  --help, -h  show help
+
+
+COPYRIGHT:
+   Copyright 2017-2018 The go-usechain Authors
+
+```
+
+# Enter the console 
+run `used console`, to syncronize the mainnet block.`--syncmode=full` means to synchronize all blocks from the chain. without this parameter it means quick syncronization.
+
+Other parameters you can type `--help` to get.
+
+```
+zhouhh@/Users/zhouhh/go/src/github.com/usechain/go-usechain git:(develop) $ ./build/bin/used console --syncmode=full
+
+```
+# Account management
+## make new account.
+```
+> personal.newAccount()
+Passphrase:
+Repeat passphrase:
+"0xb2bf42e24de2830a5fa2b391f4c72e967c4d7165"
+> use.coinbase
+"0xb2bf42e24de2830a5fa2b391f4c72e967c4d7165"
+> use.accounts
+["0xb2bf42e24de2830a5fa2b391f4c72e967c4d7165"]
+
+```
+
+## Get USE
+To get some USE from http://mainnet.usechain.cn/#/gettoken/
+
+please reference to[Get test USE for free]( :https://github.com/usechain/doc/wiki/%E6%B5%8B%E8%AF%95%E5%B8%81%E9%A2%86%E5%8F%96Mainnet)
+
+
+# Send transactions:
+
+```
+> use.getBalance(use.accounts[1])
+100000000000000000000
+> personal.unlockAccount(use.accounts[1])
+> use.sendTransaction({from:use.accounts[1],to:use.coinbase,value:web3.toHui("80", "USE")})
+INFO [03-29|15:13:11] Submitted transaction                    fullhash=0x8ae2d389f6c2e13612a007c304a4eb33e96f11038cab8c264c9b64a49ea6fa71 recipient=0xB2bF42e24de2830A5FA2b391f4C72e967C4d7165
+"0x8ae2d389f6c2e13612a007c304a4eb33e96f11038cab8c264c9b64a49ea6fa71"
+
+> use.getBalance(use.coinbase)
+380000000000000000000
+```
+
+# Do KYC:
+
+For details ,please reference to [Do kyc](https://github.com/usechain/doc/wiki/%E7%94%A8%E6%88%B7%E8%BA%AB%E4%BB%BD%E8%AE%A4%E8%AF%81%E6%B5%81%E7%A8%8B)
+```
+zhouhh@/Users/zhouhh/go/src/github.com/usechain/go-usechain git:(develop) $ ./build/bin/used verify
++--------------------------------------------------------------------------+
+| Welcome to usechain, the first mirror identity blockchain                |
+|                                                                          |
+| This command lets you create a new identity to registered                |
+| e.g ./build/bin/used verify  // create your new json info file           |
+| e.g ./build/bin/used --info=<json info file> --photo=<photo1;photo2>     |
++--------------------------------------------------------------------------+
+
+Which certificate do you use for registered?
+ 1. IDCard
+ 2. Others
+> 1
+
+What is your ID number?
+> 432021198503380214
+
+What is your name?
+> 王小川
+
+What is your gender?
+ 0. Male
+ 1. Female
+ 2. Others
+> 0
+
+What is your country? Please refer to https://en.wikipedia.org/wiki/ISO_3166-1
+> cn
+
+What is your address? (optional)
+>
+
+Now the file name is set to userData.json!
+
+INFO [03-29|15:18:50] Exported user info
+
+zhouhh@/Users/zhouhh/go/src/github.com/usechain/go-usechain git:(develop) $ ./build/bin/used verify --info=userData.json  --photo="/Users/zhouhh/Pictures/id1.png;/Users/zhouhh/Pictures/id2.png;/Users/zhouhh/Pictures/id3.png"
+INFO [03-29|15:25:29] v:                                       /Users/zhouhh/Pictures/id1.png=nil LOG15_ERROR="Normalized odd number of arguments by adding nil"
+INFO [03-29|15:25:29] v:                                       /Users/zhouhh/Pictures/id2.png=nil LOG15_ERROR="Normalized odd number of arguments by adding nil"
+INFO [03-29|15:25:29] v:                                       /Users/zhouhh/Pictures/id3.png=nil LOG15_ERROR="Normalized odd number of arguments by adding nil"
+INFO [03-29|15:25:29] Private key saved at /Users/zhouhh/Library/usechain/userrsa.prv
+INFO [03-29|15:25:29] Public key saved at /Users/zhouhh/Library/usechain/userrsa.pub
+{"status":0,"msg":"success","data":{"idKey":"d112808c7bc1a8ecf99463fc056c1b04"}}
+
+```
+After being verified by the CA adminstrator, you can get the certificate.
+
+```
+zhouhh@/Users/zhouhh/go/src/github.com/usechain/go-usechain git:(develop) $ ./build/bin/used verify --query=d112808c7bc1a8ecf99463fc056c1b04
+INFO [03-29|15:26:23] query url for idKey:                   idKey=d112808c7bc1a8ecf99463fc056c1b04
+INFO [03-29|15:26:24] Verification successful, your CA file stored in /Users/zhouhh/Library/usechain/user.crt
+
+
+> personal.unlockAccount(use.accounts[0])
+Unlock account 0xb2bf42e24de2830a5fa2b391f4c72e967c4d7165
+Passphrase:
+
+> use.sendCreditRegisterTransaction({from:use.accounts[0],to:"0xfffffffffffffffffffffffffffffffff0000001",gas:3000000, gasPrice:10000000000})
+INFO [03-29|15:40:13] Submitted transaction                    fullhash=0x44b3d3848b4eb38cdf297b9e480cc038ab27d8a34c3597a867291ec6ddb4c434 recipient=0xfFffffffffFfFFffFffFfFFfFfffFfFff0000001
+"0x44b3d3848b4eb38cdf297b9e480cc038ab27d8a34c3597a867291ec6ddb4c434"
+
+> use.getCertifications(use.accounts[0])
+1
+```
+retuns 1 means it was passed by the committee.
+
+# Be a miner
+
+Details please review from [miner](https://github.com/usechain/doc/wiki/Miner)
+
+```
+> personal.unlockAccount(use.coinbase)
+Unlock account 0xb2bf42e24de2830a5fa2b391f4c72e967c4d7165
+Passphrase:
+true
+
+> use.minerRegister({from:use.accounts[0]})
+INFO [03-29|15:45:20] Submitted transaction                    fullhash=0xd6a289d192e47864c4f1ed336455a5deffbf9117ff1886aef4815cdaf865f7a8 recipient=0xFFFFFFffFffFfFFFfFfFfFfFFfffFFffF0000002
+"0xd6a289d192e47864c4f1ed336455a5deffbf9117ff1886aef4815cdaf865f7a8"
+
+> use.isMiner(use.coinbase)
+1
+
+> personal.unlockAccount(use.coinbase,"passwd",500000)
+true
+INFO [03-29|16:05:25] Successfully sealed new block            number=1629 hash=4e3896…16391e
+INFO [03-29|16:05:25] 🔨 mined potential block                  number=1629 hash=4e3896…16391e
+INFO [03-29|16:05:25] blockNumber                              index=1629
+INFO [03-29|16:06:10] 🔗 block reached canonical chain          number=1629 hash=4e3896…16391e
+
+> use.getBlock(1629)
+{...
+miner: "0xb2bf42e24de2830a5fa2b391f4c72e967c4d7165",
+...}
+> use.coinbase
+"0xb2bf42e24de2830a5fa2b391f4c72e967c4d7165"
+> miner.stop()
+```
