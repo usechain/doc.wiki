@@ -12,7 +12,7 @@ In the future, we will make better optimization in terms of identity, to achieve
 - [Quick start (EN)](Quick-start-EN)
 - [General information](General-information)
 - [Usechain key notes](usechain_notes) 
-- [User Manual (Mainnet)](用户操作手册(Mainnet))
+- [User Manual (Mainnet)](用户操作手册Mainnet)
 - [How to do kyc](%E7%94%A8%E6%88%B7%E8%BA%AB%E4%BB%BD%E8%AE%A4%E8%AF%81%E6%B5%81%E7%A8%8B)
 - [Install and build](Installation)
 - [Miner Manual](Miner)
