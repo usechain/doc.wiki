@@ -17,7 +17,7 @@ brew install go
 Finally, build the `used` program using the following command.
 ```shell
 cd go-usechain
-make used
+make all
 ```
 
 If you see some errors related to header files of Mac OS system library, install XCode Command Line Tools, and try again.
