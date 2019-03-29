@@ -1,11 +1,14 @@
+# Warning
+** Since the Usechain mannet is alpha version, the tokens you get from Usechain faucet or from miner or from other ways is just for test. It has no value now! **
+
+** 由于目前Usechain主网是alpha版本，从Usechain水龙头获取的币或者挖矿或者其他途径获取的币，都仅限于测试，没有实际价值！ **
+
+
+***
 
 This is an Usechain quick start manual for the user to build, create account, send transactions, do KYC ,register miner and mine.
 
 The manual is base on OSX. If you use other operation system, it may be some difference.
-
-**_ Since the Usechain mannet is alpha version, the tokens you get from Usechain faucet or from miner is just for test. It has no value now! _**
-
-**_ 由于目前Usechain主网是alpha版本，从Usechain水龙头获取的币或者挖矿获取的币，都仅限于测试，没有实际价值！ _**
 
 # Abstract
 We welcome developers and users who are interested in Usechain to build the technology community together. We will reward outstanding developers, or offer work opportunities to build a truly decentralized world together. 
