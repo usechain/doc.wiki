@@ -17,7 +17,7 @@ It should be noted that registration as a miner must be the primary address and 
 
 Unlock the account in the Keystore with the password.
 
-The format of the unlock is as follows, the password and unlock time are optional.
+The format of the unlock is as follows, the password and unlock time are optional.It should be noted that the unlock duration defaults to 300 seconds.If the unlock duration is not set, the account will be restored to the locked state after the duration expires.As a result, it is impossible to continue mining. At this time, it is necessary to re-unlock to continue mining.Therefore, if you can be sure that there are no security risks, the duration parameter is recommended to be set to a bigger number,such as 999999.
 
 |  Client  | Method                                                       |
 | :------: | :----------------------------------------------------------- |
@@ -33,7 +33,7 @@ true
 
 
 
-#### Miner registration
+#### Miner register
 Miner must pay 50USE as a miner’s deposit for registration.
 In the Mainnet, if you want to become a miner, you must send a miner registration application to the chain smart contract; after the registration is successful, the miner can be released.
 
