@@ -54,7 +54,7 @@ or
 > use.sendTransaction({from:use.accounts[0],to:"0xfffffffffffffffffffffffffffffffff0000002",value:web3.toHui(50, "use"),data:"0x819f163a", gas:2000000, gasPrice:20000000000})
 ```
 
-#### Query miner
+#### Miner Query
 After the miner registers operation,you can check whether the registration is successful use the address.
 
 |  Client  | Method                                                       |
