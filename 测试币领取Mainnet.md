@@ -1,6 +1,7 @@
 # 区块链浏览器测试币领取
 
 GET USE 页面, 领取测试币。
+
 ！！**注意，目前线上挖矿和领取的测试币，都不会做映射，也没有实际价值。**
 
 ![](https://raw.githubusercontent.com/wiki/usechain/doc/pic10.png)
