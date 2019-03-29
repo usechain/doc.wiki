@@ -20,7 +20,7 @@
 
 ### Tools
 
-[Explorer](http://129.211.87.222:8550/#/explorer)
+[Explorer](http://mainnet.usechain.cn/#/)
 
 # Moonet
 - [User manual (Moonet)](用户操作手册(Moonet))
