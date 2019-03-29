@@ -1,4 +1,6 @@
 # [Home](Home)
+### Quick start
+- [Quick start EN](Quick-start-EN)
 
 ### Install and build
 - [Installing Usechain](Installation)
