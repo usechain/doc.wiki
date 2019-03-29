@@ -85,7 +85,7 @@
 
 ```
     $ cd go-usechain
-    $ make used
+    $ make all
 ```
 
 5）Run the program
