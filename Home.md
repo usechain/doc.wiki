@@ -1,3 +1,11 @@
+# Warning
+**Since the Usechain mannet is alpha version, the tokens you get from Usechain faucet or from miner or from other ways is just for test. It has no value now!**
+
+**由于目前Usechain主网是alpha版本，从Usechain水龙头获取的币或者挖矿或者其他途径获取的币，都仅限于测试，没有实际价值！**
+
+
+***
+
 Welcome to the usechain doc wiki!
 
 Usechain is the world's first mirror identity blockchain that achieves the correspondence between addresses on-chain and real identity off-chain, while maintains full privacy protection. On the basis of anonymity, Usechain vests the blockchain network with legality by identity mapping, fundamentally promote the mass application of blockchain technology. Usechain has a natural advantage on financial decentralized applications. The real-identity mapping and isolating satisfy the requirements of legality of the financial activities. The technical innovations from basic-layer to top-layer of the infrastructure lower the threshold to use blockchain technology, and promote the development of decentralized applications. Usechain will eventually construct a Wall Street on blockchain.
