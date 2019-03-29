@@ -1,6 +1,5 @@
-# Quick start
 
-This is a quick start manual for build, create account, send tranctions, do kyc ,regist miner and mine.
+This is a Usechain quick start manual for the user to build, create account, send transactions, do KYC ,register miner and mine.
 
 # Abstract
 We welcome developers and users who are interested in Usechain to build the technology community together. We will reward outstanding developers, or offer work opportunities to build a truly decentralized world together. 
@@ -11,7 +10,7 @@ We welcome developers and users who are interested in Usechain to build the tech
 
 ## Pre-Condition
 ### Hardware
-- CPU 1GHz single core or above- Free Memory 4 GB or above, 8GB is recommended- Broadband 1MBps or above - Hard Disk 10GB free hard disk or above
+- CPU 1GHz single core or above- Free Memory 4 GB or above, 8GB is recommended- Broadband 1M Bps or above - Hard Disk 10GB free hard disk or above
 
 ### Supported Operating Systems 
 We welcome you to provide reports on compatibility issues and operation testing document. 
@@ -21,7 +20,7 @@ We welcome you to provide reports on compatibility issues and operation testing 
 - Windows 7 or above
 - Other Linux distributions
 
-### Software The build enviroment may rely on the following  languages
+### Software The build environment may rely on the following  languages
 
 - go 1.9 or above
 - node.js 8.11 or above
@@ -40,7 +39,7 @@ or pull from develop branch
 ```
 zhouhh@/Users/zhouhh/go/src/github.com/usechain/go-usechain git:(develop) $ git pull
 ```
-run `make all` to build and prepare enviroment.
+run `make all` to build and prepare environment.
 
 ```
 zhouhh@/Users/zhouhh/go/src/github.com/usechain/go-usechain git:(develop) $ make all
@@ -224,7 +223,7 @@ COPYRIGHT:
 ```
 
 # Enter the console 
-run `used console`, to syncronize the mainnet block.`--syncmode=full` means to synchronize all blocks from the chain. without this parameter it means quick syncronization.
+run `used console`, to synchronize the mainnet block.`--syncmode=full` means to synchronize all blocks from the chain. without this parameter it means quick synchronization.
 
 Other parameters you can type `--help` to get.
 
