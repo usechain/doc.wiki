@@ -20,7 +20,7 @@
 
 ### Tools
 
-[Explorer](http://mainnet.usechain.cn/#/)
+- [Explorer](http://mainnet.usechain.cn/#/)
 
 # Moonet
 - [User manual (Moonet)](用户操作手册(Moonet))
