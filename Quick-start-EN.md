@@ -254,10 +254,10 @@ Repeat passphrase:
 
 ```
 
-## Get USE
+## Get USE Token
 To get some USE from http://mainnet.usechain.cn/#/gettoken/
 
-please reference to[Get test USE for free]( :https://github.com/usechain/doc/wiki/%E6%B5%8B%E8%AF%95%E5%B8%81%E9%A2%86%E5%8F%96Mainnet)
+please reference to[Get test USE for free](https://github.com/usechain/doc/wiki/%E6%B5%8B%E8%AF%95%E5%B8%81%E9%A2%86%E5%8F%96Mainnet)
 
 
 # Send transactions:
