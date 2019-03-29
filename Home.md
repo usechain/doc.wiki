@@ -17,7 +17,7 @@ In the future, we will make better optimization in terms of identity, to achieve
 - [Install and build](Installation)
 - [Miner Manual](Miner)
 - [RPOW](RPOW)
-- [Explorer](http://129.211.87.222:8550/#/explorer)
+- [Explorer](http://mainnet.usechain.cn/)
 
 # Moonet documents
 
