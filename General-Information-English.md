@@ -1,6 +1,7 @@
+（Translation not finish yet ）
 # Overview
 
-Since the identity in reality have multiple dimensions and complexity, Identity Authentication needs to be flexibly designed， to meet the various needs. For convenience, we designed the special Usechain Hierarchical Identity System. This system supports centralized PKI (Public Key Infrastructure) mechanism and distributed authentication by group intelligence. That means the system can protects privacy very well, but also has a good ability to be a regulatory system. We abstracted a credit rating and credit scores for user credit's viewing. This design is compatible with most of financial and business scenario.
+Since the identity in reality have multiple dimensions and complexity, Identity Authentication needs to be flexibly designed，to meet the various needs. For convenience, we designed the special Usechain Hierarchical Identity System. This system supports centralized PKI (Public Key Infrastructure) mechanism and distributed authentication by group intelligence. That means the system can protects privacy very well, but also has a good ability to be a regulatory system. We abstracted a credit rating and credit scores for user credit's viewing. This design is compatible with most of financial and business scenario.
 
 
 # Identity Level：
