@@ -16,7 +16,7 @@
 ### Technical Detail
 - [Usechain key notes](usechain_notes)
 - [General-Information[中文]](General-information)
-- [General-Information[English]](General-Information-English)
+- [General-Information [English]](General-Information-English)
 - [RPOW](RPOW)
 - [Account Management](Account-Management)
 - [Miner Management](Miner-Management)
