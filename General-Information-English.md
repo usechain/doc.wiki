@@ -92,22 +92,12 @@ Every nature person get only one UseId, like UUID.
 
 Every UseId can have kinds of feature. Each feature can be authenticated in independent
 
-身份信息主要由身份和证明两部分。 
-# 上链身份信息规范
-## 总体说明
-1. 字符串添加方括号表示字段只是示意说明，内容格式和实际不一样，需要重新计算或获取。
-1. 字段key 如果未添加[]，则表示确定不可更改的字段.
-1. 字段key添加？表示有疑虑的，可能移除不存在的字段。
-1. json中所有字段key和value编码采用UTF-8编码。
-2. hash算法如无特别指出，都是SHA3 keccak 256.
-3. 证书规范，遵循ITU和ISO制定的X.509(RFC3280)规范。但证书一般不保存在链上，只作为验证用。链上保留证书签名。
-1. 用户身份更换用户地址，必须是更换前账号state为0正常状态。
-1. 所有二进制信息进行base64编码
-1. @context缺省可以没有，减少存储。除非超出我们规定的格式，需要重新定义格式。
 
-将UseId基本信息，身份信息和签发认证信息分开的理由是，身份信息不会经常变动，认证信息如果用户互相认证的话会不断添加。
+# Identity Info standard
 
-## 上链信息
+Separate the identity info and issuer info for the reason that user's info can be authenticated by not only one issuer
+
+## Example
 ```json
 {
     "@context": "https://usechain.net/useid/v1",
@@ -235,7 +225,7 @@ Every UseId can have kinds of feature. Each feature can be authenticated in inde
 
 ```
 
-- @context：格式规范信息，可以不填，缺省使用系统的规范。也可以采用如下json-LD 的方式直接添加规范：
+- @context Example:
 ```
 "@context":{
     "useid":"address:40",
@@ -243,26 +233,8 @@ Every UseId can have kinds of feature. Each feature can be authenticated in inde
     "name":"string:256"
 }
 ```
-- useid：链上唯一id，不可重复，长度40字节，直接取公钥生成的账号地址。但生成后和账号保持独立，不再修改。独立的原因是为了方便切换绑定账号。不采用身份类型+id进行hash的主要原因是：子账号可能没有身份信息。第二个原因就是用户可能认证多个身份id，只能选其中一个。第三个原因是方便用户交易时用address检索身份相关信息。
-- address：用户实际账号地址，用来接收交易的。如果为空，则直接用useid。如果不为空，则用address作为实际交易地址。独立是为了避免账号被修改后，交易方发送交易到错误账号。
-- pubkey：用户绑定的公钥,必须是PEM格式。
-- nation:国家或地区，遵循国际域名国别简写。如中国是cn。无国籍填nn,none简写.
-- "entity":"[0/1/2/3],实体类型。 0:human人类，1：orgnization 单位，组织，2：软硬件，包括传感器，手机，汽车，计算机，机器人等，3：other 其他
-- claim ：身份信息声明
-- certype: certificate type,证件类型
-- data：数据。如果是加密数据，用Base64编码。使用时，需先base64解码。再解密。
-- alg：算法
-- issuer：签发者及其认证信息
-- 索引hash：由证件类型+证件id的hash组成:`hash(type+id)`。这样做的好处是相同的证件，只允许注册1次。不同的证件，如果号码相同，索引不会重复，都可以上链。相同hash会覆盖内容，相当于是内容更新。Hash算法为keccak 256.
 
-- sign：签名数据，base64编码存储。
-- cdate:create date. 创建或处理时间,类型为LONG，0时区计时。
-- bdate：begin date. 开始时间。类型为LONG，0时区计时。
-- edate:end date 或expire date。过期时间或结束时间，类型为LONG，0时区计时。
-- fpr：finger print,content hash，是原始明文去掉格式化空白字符后的hash值。hash算法为SHA3 keccak 256.
-
-
-data的原始形式`示例1`：
+Identity Example：
 
 ```json
 {
