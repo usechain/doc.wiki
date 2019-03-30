@@ -86,7 +86,7 @@ The certification and basic personal info will be stored on the chain after been
 Usechain will not keep other personal info for security consideration and chain performance, just record the data hash on the Identity Smart Contract.
 
 ## Identity Format
-follow the [w3c DID standard] (https://w3c-ccg.github.io/did-spec/)，use the [JSON-LD](https://www.w3.org/TR/json-ld/) data format。
+follow the [w3c DID standard](https://w3c-ccg.github.io/did-spec/)，use the [JSON-LD](https://www.w3.org/TR/json-ld/) data format。
 
 Every nature person get only one UseId, like UUID. 
 
