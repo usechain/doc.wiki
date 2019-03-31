@@ -29,7 +29,7 @@ In the future, we will make better optimization in terms of identity, to achieve
 - [Explorer](http://mainnet.usechain.cn/)
 # Download
 ## UWallet Android DApp
-- [Usechain Wallet Android](http://usebj.oss-cn-beijing.aliyuncs.com/dapp/UWallet-0.10.apk)
+- [Usechain Wallet Android](http://usebj.oss-cn-beijing.aliyuncs.com/dapp/UWallet-0.10.0.apk)
 - Usechain Wallet iOS: Please concat us and give us your device UUID for test.
 
 ## Mainnet release
