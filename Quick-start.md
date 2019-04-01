@@ -239,6 +239,7 @@ COPYRIGHT:
 zhouhh@/Users/zhouhh/go/src/github.com/usechain/go-usechain git:(develop) $ ./build/bin/used console --syncmode=full
 
 ```
+控制台会不停的打印同步信息等日志，这是正常现象，不会影响你的命令行输入操作。执行 `use.blockNumber`命令查看到同步的高度。同步需要一段时间，请耐心等待。
 # 账户管理
 ## 创建账户：
 ```
