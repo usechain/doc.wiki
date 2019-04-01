@@ -1,5 +1,6 @@
 # [Home](Home)
 ### Quick start
+- [快速开始](Quick-start)
 - [Quick start EN](Quick-start-EN)
 
 ### Install and build
