@@ -89,6 +89,23 @@ true
 > miner.start()
 ```
 
+#### 矿工注销 
+
+与矿工注册相对应，如果需要注销矿工操作，需要向矿工注册合约发起注销申请，同样是发送一笔交易。
+这里特别强调一下，因为RPOW共识机制对于长期不在线或者不参与挖矿的矿工有相应的惩罚机制，即扣留注册矿工时支付押金的一半，
+因此建议在需要关闭机器或者暂停挖矿之前，先注销矿工。目前在非惩罚状态下，注销矿工会全额退回押金。
+
+| Client   | Method                                                       |
+| -------- | ------------------------------------------------------------ |
+| Console  | use.minerUnRegister({from: address})                         |
+| JSON-PRC | {"method": "use_minerUnRegister", "params": [{from: address}]} |
+
+##### Example
+
+``` javascript
+> use.minerUnRegister({from: address})
+```
+---
 
 
 #### 停止挖矿
@@ -106,21 +123,3 @@ true
 > miner.stop()
 true
 ```
-
-
-
-#### 矿工注销 
-
-与矿工注册相对应，如果需要注销矿工操作，需要向矿工注册合约发起注销申请，同样是发送一笔交易。
-
-| Client   | Method                                                       |
-| -------- | ------------------------------------------------------------ |
-| Console  | use.minerUnRegister({from: address})                         |
-| JSON-PRC | {"method": "use_minerUnRegister", "params": [{from: address}]} |
-
-##### Example
-
-``` javascript
-> use.minerUnRegister({from: address})
-```
----
