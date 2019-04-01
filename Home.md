@@ -1,3 +1,6 @@
+# 中文版
+- [点击切换中文版](home_zh)
+***
 # Warning
 **Since the Usechain mannet is alpha version, the tokens you get from Usechain faucet or from miner or from other ways is just for test. It has no real value now!**
 
