@@ -105,8 +105,6 @@ true
 ``` javascript
 > use.minerUnRegister({from: address})
 ```
----
-
 
 #### 停止挖矿
 
@@ -123,3 +121,4 @@ true
 > miner.stop()
 true
 ```
+---
