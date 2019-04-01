@@ -1,4 +1,6 @@
-
+# English Page
+- [Click me go to the english page](Miner-EN)
+***
 
 # 挖矿
 
