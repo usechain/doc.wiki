@@ -92,7 +92,7 @@ Start CPU mining, you can choose the number of threads to start mining.
 
 #### Miner UnRegister
 
-If you need to unregister the miner operation,you should send a unregister request to the miner registration smart contract, it is also send a transaction.
+If you need to unregister the miner operation,you should send a unregister request to the miner registration smart contract, it is also send a transaction.It should be emphasized that because the RPOW consensus mechanism has a penalty mechanism for miners who are not online or who are not involved in mining, that is detained half of the deposit paid by the miner at the time of the registration operation.Therefore, it is recommended to unregister the miner before you need to shut down the machine or stop mining.Now in the non-punishment state, the unregister operation will return the all deposit.
 
 | Client   | Method                                                       |
 | -------- | ------------------------------------------------------------ |
