@@ -19,7 +19,7 @@ It should be noted that registration as a miner must be the primary address and 
 
 Unlock the account in the Keystore with the password.
 
-The format of the unlock is as follows, the password and unlock time are optional.It should be noted that the unlock duration defaults to 300 seconds.If the unlock duration is not set, the account will be restored to the locked state after the duration expires.As a result, it is impossible to continue mining. At this time, it is necessary to re-unlock to continue mining.Therefore, if you can be sure that there are no security risks, the duration parameter is recommended to be set to a bigger number,such as 999999.
+The format of the unlock is as follows, the password and unlock time are optional.It should be noted that the unlock duration defaults to 300 seconds.If the unlock duration is not set, the account will be restored to the locked state after the duration expires.As a result, it is impossible to continue mining. At this time, it is necessary to re-unlock to continue mining.Therefore, if you can be sure that there are no security risks, the duration parameter is recommended to be set to a bigger number,param of duration set to 0 to permanently unlock(For security reasons, the miner node should not open the rpc external port).
 
 |  Client  | Method                                                       |
 | :------: | :----------------------------------------------------------- |
@@ -90,6 +90,22 @@ Start CPU mining, you can choose the number of threads to start mining.
 ```
 
 
+#### Miner UnRegister
+
+If you need to unregister the miner operation,you should send a unregister request to the miner registration smart contract, it is also send a transaction.
+
+| Client   | Method                                                       |
+| -------- | ------------------------------------------------------------ |
+| Console  | use.minerUnRegister({from: address})                         |
+| JSON-PRC | {"method": "use_minerUnRegister", "params": [{from: address}]} |
+
+##### Example
+
+``` javascript
+> use.minerUnRegister({from: address})
+```
+
+
 
 #### Mining Stop
 
@@ -105,22 +121,5 @@ Stop CPU mining
 ```javascript
 > miner.stop()
 true
-```
-
-
-
-#### Miner UnRegister
-
-If you need to unregister the miner operation,you should send a unregister request to the miner registration smart contract, it is also send a transaction.
-
-| Client   | Method                                                       |
-| -------- | ------------------------------------------------------------ |
-| Console  | use.minerUnRegister({from: address})                         |
-| JSON-PRC | {"method": "use_minerUnRegister", "params": [{from: address}]} |
-
-##### Example
-
-``` javascript
-> use.minerUnRegister({from: address})
 ```
 ---
