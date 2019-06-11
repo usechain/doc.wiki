@@ -9,7 +9,7 @@
 
 ### Usage And Interface
 
-- [User manual (Mainnet)](%E7%94%A8%E6%88%B7%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8C(Mainnet))
+- [User manual (Mainnet)](用户操作手册Mainnet)
 - [Miner Manual[中文]](Miner)
 - [Miner Manual[English]](Miner-EN)
 - [Get test USE token for free](%E6%B5%8B%E8%AF%95%E5%B8%81%E9%A2%86%E5%8F%96Mainnet)
