@@ -10,6 +10,7 @@
 ### Usage And Interface
 
 - [User manual (Mainnet)](用户操作手册Mainnet)
+- [用户身份认证流程 (Mainnet)](用户身份认证流程)
 - [Miner Manual[中文]](Miner)
 - [Miner Manual[English]](Miner-EN)
 - [Get test USE token for free](%E6%B5%8B%E8%AF%95%E5%B8%81%E9%A2%86%E5%8F%96Mainnet)
