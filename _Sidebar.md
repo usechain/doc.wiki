@@ -20,6 +20,7 @@
 - [General-Information[中文]](General-information)
 - [General-Information [English]](General-Information-English)
 - [RPOW](RPOW)
+- [Credit Scoring System](信用分系统)
 - [Account Management](Account-Management)
 - [Miner Management](Miner-Management)
 - [Transaction & Smart Contract](Transaction-&-Smart-Contract)
