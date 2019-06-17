@@ -77,7 +77,7 @@ mainnetCA.pem moonetCA.pem
 ```
 
 # 命令行帮助
-如果你需要帮助，你可以运行“used——help”。
+如果你需要帮助，你可以运行`used --help`。
 
 ```
 zhouhh@/Users/zhouhh/go/src/github.com/usechain/go-usechain git:(develop) $ ./build/bin/used --help
@@ -264,38 +264,59 @@ zhouhh@/Users/zhouhh/go/src/github.com/usechain/go-usechain git:(develop) $ ./bu
 
 ```
 控制台会不停的打印同步信息等日志，这是正常现象，不会影响你的命令行输入操作。执行 `use.blockNumber`命令查看到同步的高度。同步需要一段时间，请耐心等待。
+
+## 问题
+如果遇到类似下面的错误:
+```
+ERROR[06-17|15:51:03] Failed to decode state object addr=0x0000000000000000000000000000000000000000 err="rlp: expected input list for common.Lock, decoding into (state.Account).Lock"
+```
+表示你应该备份并清空原有区块数据。请参考[初始化]章节。
+
+
 # 账户管理
 ## 创建账户：
+
 ```
 > personal.newAccount()
 Passphrase:
 Repeat passphrase:
-"0xb2bf42e24de2830a5fa2b391f4c72e967c4d7165"
+"UmUYMXuZPZGs89vwPZGUhrSv3rxVe2SoxVm"
+> personal.newAccount()
+Passphrase:
+Repeat passphrase:
+"UmfaVTmQxX9SK47FmAG9toRJVeZMrzxR5tk"
 > use.coinbase
-"0xb2bf42e24de2830a5fa2b391f4c72e967c4d7165"
+"UmUYMXuZPZGs89vwPZGUhrSv3rxVe2SoxVm"
 > use.accounts
-["0xb2bf42e24de2830a5fa2b391f4c72e967c4d7165"]
+["UmUYMXuZPZGs89vwPZGUhrSv3rxVe2SoxVm", "UmfaVTmQxX9SK47FmAG9toRJVeZMrzxR5tk"]
 
 ```
 
 ## 获取USE测试币
-获取USE： http://mainnet.usechain.cn/#/gettoken/
+获取USE： https://mainnet.usechain.cn/#/gettoken/
 
 请参考[免费获取测试USE](https://github.com/usechain/doc/wiki/%E6%B5%8B%E8%AF%95%E5%B8%81%E9%A2%86%E5%8F%96Mainnet)
 
+![get use](faucet201906171@2x.png)
 
 # 发送交易:
 
 ```
-> use.getBalance(use.accounts[1])
+> use.getBalance(use.accounts[0])
 100000000000000000000
-> personal.unlockAccount(use.accounts[1])
-> use.sendTransaction({from:use.accounts[1],to:use.coinbase,value:web3.toHui("80", "USE")})
-INFO [03-29|15:13:11] Submitted transaction                    fullhash=0x8ae2d389f6c2e13612a007c304a4eb33e96f11038cab8c264c9b64a49ea6fa71 recipient=0xB2bF42e24de2830A5FA2b391f4C72e967C4d7165
-"0x8ae2d389f6c2e13612a007c304a4eb33e96f11038cab8c264c9b64a49ea6fa71"
-
+> use.getBalance(use.accounts[1])
+0
+> personal.unlockAccount(use.accounts[0])
+Unlock account UmUYMXuZPZGs89vwPZGUhrSv3rxVe2SoxVm
+Passphrase:
+true
+> use.sendTransaction({from:use.accounts[0],to:use.accounts[1],value:web3.toHui("80", "USE")})
+INFO [06-17|16:57:25] Submitted transaction                    fullhash=0xffe1fcb1a94c5b61637db38f1cbf4aff0c1c101af36d75ec72e21546abfa1c35 recipient=UmfaVTmQxX9SK47FmAG9toRJVeZMrzxR5tk
+"0xffe1fcb1a94c5b61637db38f1cbf4aff0c1c101af36d75ec72e21546abfa1c35"
 > use.getBalance(use.coinbase)
-380000000000000000000
+19999958000000000000
+> use.getBalance(use.accounts[1])
+80000000000000000000
 ```
 
 # 制作KYC:
@@ -338,31 +359,35 @@ Now the file name is set to userData.json!
 
 INFO [03-29|15:18:50] Exported user info
 
-zhouhh@/Users/zhouhh/go/src/github.com/usechain/go-usechain git:(develop) $ ./build/bin/used verify --info=userData.json  --photo="/Users/zhouhh/Pictures/id1.png;/Users/zhouhh/Pictures/id2.png;/Users/zhouhh/Pictures/id3.png"
-INFO [03-29|15:25:29] v:                                       /Users/zhouhh/Pictures/id1.png=nil LOG15_ERROR="Normalized odd number of arguments by adding nil"
-INFO [03-29|15:25:29] v:                                       /Users/zhouhh/Pictures/id2.png=nil LOG15_ERROR="Normalized odd number of arguments by adding nil"
-INFO [03-29|15:25:29] v:                                       /Users/zhouhh/Pictures/id3.png=nil LOG15_ERROR="Normalized odd number of arguments by adding nil"
-INFO [03-29|15:25:29] Private key saved at /Users/zhouhh/Library/usechain/userrsa.prv
-INFO [03-29|15:25:29] Public key saved at /Users/zhouhh/Library/usechain/userrsa.pub
-{"status":0,"msg":"success","data":{"idKey":"d112808c7bc1a8ecf99463fc056c1b04"}}
+zhouhh@/Users/zhouhh/git/usechain/src/github.com/usechain/go-usechain git:(develop) ✗ $ ./build/bin/used verify --info=userData.json  --photo="/Users/zhouhh/Pictures/id1.png;/Users/zhouhh/Pictures/id2.png;/Users/zhouhh/Pictures/id3.png"
 
+INFO [06-17|17:01:46] Read photo:                              Name=/Users/zhouhh/Pictures/id1.png
+INFO [06-17|17:01:46] Read photo:                              Name=/Users/zhouhh/Pictures/id2.png
+INFO [06-17|17:01:46] Read photo:                              Name=/Users/zhouhh/Pictures/id3.png
+INFO [06-17|17:01:46] Private key saved at /Users/zhouhh/Library/usechain/userrsa.prv
+INFO [06-17|17:01:46] Public key saved at /Users/zhouhh/Library/usechain/userrsa.pub
+{"status":0,"msg":"success","data":{"idKey":"733557724611016ea6d4e97b50dcef8b"}}
 ```
+
 经过CA管理员的认证后，你会获得证书。
 
+
 ```
-zhouhh@/Users/zhouhh/go/src/github.com/usechain/go-usechain git:(develop) $ ./build/bin/used verify --query=d112808c7bc1a8ecf99463fc056c1b04
-INFO [03-29|15:26:23] query url for idKey:                   idKey=d112808c7bc1a8ecf99463fc056c1b04
-INFO [03-29|15:26:24] Verification successful, your CA file stored in /Users/zhouhh/Library/usechain/user.crt
-
-
+zhouhh@/Users/zhouhh/git/usechain/src/github.com/usechain/go-usechain git:(develop) ✗ $ ./build/bin/used verify --query=733557724611016ea6d4e97b50dcef8b
+INFO [06-17|17:03:50] query url for idKey:                     idKey=733557724611016ea6d4e97b50dcef8b
+INFO [06-17|17:03:50] CAbuf:                                   CAbuf="{\"status\":0,\"msg\":\"success\",\"data\":{\"cert\":\"-----BEGIN CERTIFICATE-----\n...-----END CERTIFICATE-----\\n\"}}"
+INFO [06-17|17:03:50] Verification successful, your CA file stored in /Users/zhouhh/Library/usechain/user.crt
 > personal.unlockAccount(use.accounts[0])
-Unlock account 0xb2bf42e24de2830a5fa2b391f4c72e967c4d7165
-Passphrase:
+Unlock account UmUYMXuZPZGs89vwPZGUhrSv3rxVe2SoxVm
+true
 
-> use.sendCreditRegisterTransaction({from:use.accounts[0],to:"0xfffffffffffffffffffffffffffffffff0000001",gas:3000000, gasPrice:10000000000})
-INFO [03-29|15:40:13] Submitted transaction                    fullhash=0x44b3d3848b4eb38cdf297b9e480cc038ab27d8a34c3597a867291ec6ddb4c434 recipient=0xfFffffffffFfFFffFffFfFFfFfffFfFff0000001
-"0x44b3d3848b4eb38cdf297b9e480cc038ab27d8a34c3597a867291ec6ddb4c434"
+```
+请根据genesis.json文件，找到验证合约的地址，以确保正确性。
 
+```
+> use.sendCreditRegisterTransaction({from:use.accounts[0],to:"UmixYUgBHA9vJj47myQKn8uZAm4an7zyYJ8",gas:3000000, gasPrice:10000000000})
+INFO [06-17|17:09:17] Submitted transaction                    fullhash=0x3eaf274226002f56b13ca39d4538e4f8fc96d8e4fc745cb093b304ef85919b18 recipient=UmixYUgBHA9vJj47myQKn8uZAm4an7zyYJ8
+"0x3eaf274226002f56b13ca39d4538e4f8fc96d8e4fc745cb093b304ef85919b18"
 > use.getCertifications(use.accounts[0])
 1
 ```
@@ -373,15 +398,23 @@ INFO [03-29|15:40:13] Submitted transaction                    fullhash=0x44b3d3
 详情请参考[成为矿工](https://github.com/usechain/doc/wiki/Miner)
 
 ```
-> personal.unlockAccount(use.coinbase)
+> personal.unlockAccount(use.accounts[0])
 Unlock account 0xb2bf42e24de2830a5fa2b391f4c72e967c4d7165
 Passphrase:
 true
 
 > use.minerRegister({from:use.accounts[0]})
-INFO [03-29|15:45:20] Submitted transaction                    fullhash=0xd6a289d192e47864c4f1ed336455a5deffbf9117ff1886aef4815cdaf865f7a8 recipient=0xFFFFFFffFffFfFFFfFfFfFfFFfffFFffF0000002
-"0xd6a289d192e47864c4f1ed336455a5deffbf9117ff1886aef4815cdaf865f7a8"
+Error: insufficient funds for gas * price + value
+```
+你应该保证余额大于50USE以上。其中50USE是质押锁定的，会随着网络情况而调整。否则会报余额不足错误。
 
+```
+> personal.unlockAccount(use.accounts[1])
+Unlock account UmfaVTmQxX9SK47FmAG9toRJVeZMrzxR5tk
+Passphrase:
+true
+
+> use.sendTransaction({from:use.accounts[1],to:use.accounts[0],value:web3.toHui("50", "USE")})
 > use.isMiner(use.coinbase)
 1
 
