@@ -391,10 +391,9 @@ Details please review from [miner](https://github.com/usechain/doc/wiki/Miner)
 
 ```
 > personal.unlockAccount(use.accounts[0])
-Unlock account 0xb2bf42e24de2830a5fa2b391f4c72e967c4d7165
+Unlock account UmUYMXuZPZGs89vwPZGUhrSv3rxVe2SoxVm
 Passphrase:
 true
-
 > use.minerRegister({from:use.accounts[0]})
 Error: insufficient funds for gas * price + value
 ```
@@ -411,21 +410,29 @@ true
 INFO [06-17|17:25:46] Submitted transaction                    fullhash=0x3a4260e2f7b4fe4f50ae39b8b47e34853c554c889478629a75d4d6962676205d recipient=UmUYMXuZPZGs89vwPZGUhrSv3rxVe2SoxVm
 "0x3a4260e2f7b4fe4f50ae39b8b47e34853c554c889478629a75d4d6962676205d"
 
-> use.isMiner(use.coinbase)
+> use.minerRegister({from:use.accounts[0]})
+INFO [06-17|19:04:48] Submitted transaction                    fullhash=0x04764e180ca7de4fc28fa074144b48c9bcfc351a9549a99d83507d9cd052f5a4 recipient=UmixYUgBHA9vJj47myQKn8uZAm4anEfrG78
+"0x04764e180ca7de4fc28fa074144b48c9bcfc351a9549a99d83507d9cd052f5a4"
+
+> use.isMiner(use.accounts[0])
 1
 
 > personal.unlockAccount(use.coinbase,"passwd",500000)
 true
-INFO [03-29|16:05:25] Successfully sealed new block            number=1629 hash=4e3896…16391e
-INFO [03-29|16:05:25] 🔨 mined potential block                  number=1629 hash=4e3896…16391e
-INFO [03-29|16:05:25] blockNumber                              index=1629
-INFO [03-29|16:06:10] 🔗 block reached canonical chain          number=1629 hash=4e3896…16391e
+> miner.start()
 
-> use.getBlock(1629)
+INFO [06-17|19:07:15] Commit new mining work                   number=69765 txs=0     elapsed=3.429ms
+INFO [06-17|19:07:15] Successfully sealed new block            number=69765 hash=d00e5f…cc710d
+INFO [06-17|19:07:15] 🔨 mined potential block                  number=69765 hash=d00e5f…cc710d
+INFO [06-17|19:07:15] blockNumber                              index=69765
+INFO [06-17|19:07:15] block time slot                          time=5
+INFO [06-17|19:08:15] 🔗 block reached canonical chain          number=69765 hash=d00e5f…cc710d
+
+> use.getBlock(69765)
 {...
-miner: "0xb2bf42e24de2830a5fa2b391f4c72e967c4d7165",
+miner: "UmUYMXuZPZGs89vwPZGUhrSv3rxVe2SoxVm",
 ...}
 > use.coinbase
-"0xb2bf42e24de2830a5fa2b391f4c72e967c4d7165"
+"UmUYMXuZPZGs89vwPZGUhrSv3rxVe2SoxVm"
 > miner.stop()
 ```
