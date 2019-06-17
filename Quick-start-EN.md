@@ -51,6 +51,9 @@ or pull from develop branch
 ```
 zhouhh@/Users/zhouhh/go/src/github.com/usechain/go-usechain git:(develop) $ git pull
 ```
+
+if you have tested Usechain before, you should backup and remove `/Users/zhouhh/Library/usechain`.
+
 run `make all` to build and prepare environment.
 
 ```
@@ -67,6 +70,11 @@ history		keystore	mainnetCA.pem	moonetCA.pem	used
 
 Done!
 
+```
+
+```
+zhouhh@/Users/zhouhh/Library/usechain $ ls
+mainnetCA.pem moonetCA.pem
 ```
 
 # Command help
@@ -233,6 +241,18 @@ COPYRIGHT:
    Copyright 2017-2018 The go-usechain Authors
 
 ```
+# Init
+You shuld run init to initialize the contract and other configuration data for Usechain to run.
+```
+zhouhh@/Users/zhouhh/git/go-usechain git:(develop) ✗ $ ./build/bin/used init build/config/genesis.json
+zhouhh@/Users/zhouhh/Library/usechain $ ls -l
+total 16
+drwx------  2 zhouhh  staff    64 Jun 17 15:59 keystore
+-rw-r--r--  1 zhouhh  staff  1155 Jun 17 15:55 mainnetCA.pem
+-rw-r--r--  1 zhouhh  staff  1172 Jun 17 15:55 moonetCA.pem
+drwxr-xr-x  4 zhouhh  staff   128 Jun 17 15:59 used
+```
+It will create tow directories,which is `keystore` and `used`.
 
 # Enter the console 
 run `used console`, to synchronize the mainnet block.`--syncmode=full` means to synchronize all blocks from the chain. without this parameter it means quick synchronization.

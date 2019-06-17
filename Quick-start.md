@@ -50,6 +50,8 @@ zhouhh@/Users/zhouhh/go/src/github.com/usechain/ $ git clone https://github.com/
 ```
 zhouhh@/Users/zhouhh/go/src/github.com/usechain/go-usechain git:(develop) $ git pull
 ```
+如果以前有测试，需要备份并清空`/Users/zhouhh/Library/usechain`，其中zhouhh替换为您自己的用户名。该目录是缺省存放证书和数据的目录。
+
 执行 `make all`创建运行准备环境。
 
 ```
@@ -66,6 +68,12 @@ history		keystore	mainnetCA.pem	moonetCA.pem	used
 
 Done!
 
+```
+
+此时会将主网和测试网证书放到/Users/zhouhh/Library/usechain目录下，并在build/bin下生成used等二进制文件。
+```
+zhouhh@/Users/zhouhh/Library/usechain $ ls
+mainnetCA.pem moonetCA.pem
 ```
 
 # 命令行帮助
@@ -232,6 +240,19 @@ COPYRIGHT:
    Copyright 2017-2018 The go-usechain Authors
 
 ```
+
+# 初始化
+初始化主要完成内置合约和网络，配置初始化。
+```
+zhouhh@/Users/zhouhh/git/go-usechain git:(develop) ✗ $ ./build/bin/used init build/config/genesis.json
+zhouhh@/Users/zhouhh/Library/usechain $ ls -l
+total 16
+drwx------  2 zhouhh  staff    64 Jun 17 15:59 keystore
+-rw-r--r--  1 zhouhh  staff  1155 Jun 17 15:55 mainnetCA.pem
+-rw-r--r--  1 zhouhh  staff  1172 Jun 17 15:55 moonetCA.pem
+drwxr-xr-x  4 zhouhh  staff   128 Jun 17 15:59 used
+```
+此时会创建keystore和used两个目录。
 
 # 进入到控制台 
 执行 `used console`命令, 开始同步主网区块。`--syncmode=full`表示同步主网的完整区块，没有该参数表示执行快速同步。
