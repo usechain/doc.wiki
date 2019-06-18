@@ -436,3 +436,16 @@ miner: "UmUYMXuZPZGs89vwPZGUhrSv3rxVe2SoxVm",
 "UmUYMXuZPZGs89vwPZGUhrSv3rxVe2SoxVm"
 > miner.stop()
 ```
+If you didn't run `miner.stop()`, and you can't mining, eg. the network is disconnected, or the program exited, you should be punished. More than 3 times you will be added to blacklist, and can't be a miner forever.
+
+```
+> miner.start()
+INFO [06-18|09:43:24] Transaction pool price threshold updated price=1000000000
+INFO [06-18|09:43:24] Usebase automatically configured         address=UmUYMXuZPZGs89vwPZGUhrSv3rxVe2SoxVm
+INFO [06-18|09:43:24] Miner on line Msg is sent                hash=0x153b31cde07d24244374197a71e7e2d59bbc079b667779f5ff4c470938c7b92f
+INFO [06-18|09:43:24] Starting mining operation
+null
+> WARN [06-18|09:43:24] Coinbase's misconducts:                  misconducts=150
+WARN [06-18|09:43:24] Coinbase is being punished, Mining will commence after:  blockNumber=87406
+
+```

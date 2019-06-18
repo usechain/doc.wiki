@@ -444,3 +444,16 @@ miner: "UmUYMXuZPZGs89vwPZGUhrSv3rxVe2SoxVm",
 "UmUYMXuZPZGs89vwPZGUhrSv3rxVe2SoxVm"
 > miner.stop()
 ```	
+如果没有执行`miner.stop()`, 而又不能挖矿，如网络断了，或程序直接退出，则可能被惩罚。被惩罚3次后将被列入黑名单，不能加入挖矿。
+
+```
+> miner.start()
+INFO [06-18|09:43:24] Transaction pool price threshold updated price=1000000000
+INFO [06-18|09:43:24] Usebase automatically configured         address=UmUYMXuZPZGs89vwPZGUhrSv3rxVe2SoxVm
+INFO [06-18|09:43:24] Miner on line Msg is sent                hash=0x153b31cde07d24244374197a71e7e2d59bbc079b667779f5ff4c470938c7b92f
+INFO [06-18|09:43:24] Starting mining operation
+null
+> WARN [06-18|09:43:24] Coinbase's misconducts:                  misconducts=150
+WARN [06-18|09:43:24] Coinbase is being punished, Mining will commence after:  blockNumber=87406
+
+```
