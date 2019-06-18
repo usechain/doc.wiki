@@ -443,4 +443,4 @@ miner: "UmUYMXuZPZGs89vwPZGUhrSv3rxVe2SoxVm",
 > use.coinbase
 "UmUYMXuZPZGs89vwPZGUhrSv3rxVe2SoxVm"
 > miner.stop()
-```
+```	

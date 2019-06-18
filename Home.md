@@ -2,9 +2,9 @@
 - [点击切换中文版](home_zh)
 ***
 # Warning
-**Since the Usechain mannet is alpha version, the tokens you get from Usechain faucet or from miner or from other ways is just for test. It has no real value now!**
+**Since the Usechain mannet is Beta version, the tokens you get from Usechain faucet or from miner or from other ways is just for test. It has no real value now!**
 
-**由于目前Usechain主网是alpha版本，从Usechain水龙头获取的币或者挖矿或者其他途径获取的币，都仅限于测试，现阶段没有实际价值！**
+**由于目前Usechain主网是Beta版本，从Usechain水龙头获取的币或者挖矿或者其他途径获取的币，都仅限于测试，现阶段没有实际价值！**
 
 
 ***
